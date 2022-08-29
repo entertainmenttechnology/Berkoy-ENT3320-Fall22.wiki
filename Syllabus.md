@@ -151,8 +151,7 @@ _The schedule is subject to change as needed._
 **Session 6, 10/17:** BHN by --, R&D Challenge 2     
 **Session 7, 10/24:** BHN by --, R&D Challenge 2      
 **Session 8, 10/31:** BHN by --, Challenge 2 due / Presentations, Field Trip           
-**Session 9, 11/7:** BHN by --, R&D Challenge 3           
-(3/30: NO CLASS - SPRING RECESS)    
+**Session 9, 11/7:** BHN by --, R&D Challenge 3               
 **Session 10, 11/14:** BHN by --, R&D Challenge 3   
 **Session 11, 11/21:** BHN by --, Challenge 3 due / Presentations, Field Trip                        
 **Session 12, 11/28:** BHN by --, R&D Challenge 4        
