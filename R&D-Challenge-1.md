@@ -41,7 +41,8 @@ Details below.
   
   
 **R&D 1 IDENTIFYING RESOURCES / GETTING ORGANIZED:**       
-The main mission for RD_1 is to become familiar with project needs as a whole, the team's varying roles, and to organize our structures for moving forward. This organization will continue to evolve, as we identify new needs and effective processes.  
+The main mission for RD_1 is to become familiar with project needs as a whole, the team's varying roles, and to organize our structures for moving forward. This organization will continue to evolve, as we identify new needs and effective processes.    
+* Gather student emails for inviting to Google Drive and send to AB.  
 * Schedule all BHNs, confirming with team members on date preferences. Reserve doubled-up days for presentation days.    
 * Test Zoom co-host capabilities with AB.      
 * Identify and begin to create structure for tracking team progress. 
