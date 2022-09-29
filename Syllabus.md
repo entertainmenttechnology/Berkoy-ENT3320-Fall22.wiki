@@ -143,21 +143,21 @@ _The schedule is subject to change as needed._
 **Session 1, 8/29:** BHN by Allison, Introductions, Project Overview, Set Up       
 (9/5: NO CLASS - COLLEGE CLOSED)   
 **Session 2, 9/12 ASYNCHRONOUS R&D PREP** - NO ZOOM TODAY   
-**Session 3, 9/19:** BHN by --, R&D Challenge 1      
+**Session 3, 9/19:** BHN by Pablo, R&D Challenge 1      
 (9/26: NO CLASS - COLLEGE CLOSED)   
-**Session 4, 9/29 (THURSDAY FOLLOWS MONDAY SCHEDULE):** BHN by --, R&D Challenge 1      
-**Session 5, 10/3:** BHN by --, Challenge 1 due / Presentations, Field Trip   
+**Session 4, 9/29 (THURSDAY FOLLOWS MONDAY SCHEDULE):** BHN by Chen, R&D Challenge 1      
+**Session 5, 10/3:** BHN by Cordell (AM) and Su Huan (PM), Challenge 1 due / Presentations, Field Trip   
 (10/10: NO CLASS - COLLEGE CLOSED)            
-**Session 6, 10/17:** BHN by --, R&D Challenge 2     
-**Session 7, 10/24:** BHN by --, R&D Challenge 2      
-**Session 8, 10/31:** BHN by --, Challenge 2 due / Presentations, Field Trip           
-**Session 9, 11/7:** BHN by --, R&D Challenge 3               
-**Session 10, 11/14:** BHN by --, R&D Challenge 3   
-**Session 11, 11/21:** BHN by --, Challenge 3 due / Presentations, Field Trip                        
-**Session 12, 11/28:** BHN by --, R&D Challenge 4        
-**Session 13, 12/5:** BHN by --, R&D Challenge 4           
-**Session 14, 12/12:** BHN by --, Challenge 4 due / Presentations, Final Iteration Prep              
-**Session 15, 12/19:** BHN by --, R&D Final Iteration Challenge, Final Presentations, and Wrap Up                           
+**Session 6, 10/17:** BHN by Dorte, R&D Challenge 2     
+**Session 7, 10/24:** BHN by Jared, R&D Challenge 2      
+**Session 8, 10/31:** BHN by Justice (AM) and Donnell (PM), Challenge 2 due / Presentations, Field Trip           
+**Session 9, 11/7:** BHN by Johnathan, R&D Challenge 3               
+**Session 10, 11/14:** BHN by Karla, R&D Challenge 3   
+**Session 11, 11/21:** BHN by Kyle, Challenge 3 due / Presentations, Field Trip                        
+**Session 12, 11/28:** BHN by Ling Mei, R&D Challenge 4        
+**Session 13, 12/5:** BHN by Mamadou, R&D Challenge 4           
+**Session 14, 12/12:** BHN by Max, Challenge 4 due / Presentations, Final Iteration Prep              
+**Session 15, 12/19:** BHN by Sahan, R&D Final Iteration Challenge, Final Presentations, and Wrap Up                           
  
    
 
