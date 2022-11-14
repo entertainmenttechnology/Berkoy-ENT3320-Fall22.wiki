@@ -71,7 +71,7 @@ Details below.
   
 
 ## Researchers / Technical Specialists— Pablo, Johnathan, Ling Mei, Jared     
-* This R+D builds upon your past research and the research of your classmates. Review the "text to image" and "text to video" research from prior R+Ds in Google Drive. Expand upon this research, digging deeper into how these different platforms use machine learning to create new visual output. Wherever you encounter ML jargon and terms you do not know, research these terms further, and paraphrase them so that anyone outside of the field can understand them. How do these ML models compare to the ML processes you have encountered in TensorFlow, such as PoseNet?  
+* This R+D builds upon your past research and the research of your classmates. Review the "text to image" and "text to video" research from prior R+Ds in Google Drive. Expand upon this research, digging deeper into how these different platforms use machine learning to create new visual output. Wherever you encounter ML jargon and terms you do not know, research these terms further, and paraphrase them so that anyone outside of the field can understand them. How do these ML models compare to the ML processes you have encountered in TensorFlow, such as PoseNet? _(Update: focus on text-to-image platforms DALL-E, Stable Diffusion, and Midjourney as well as text-to-video platforms Imagen and Meta's Make-a-Video.)_       
 * Put together a short report and short presentation summarizing the above. 
 
 **R&D 3 DELIVERABLES:**   
