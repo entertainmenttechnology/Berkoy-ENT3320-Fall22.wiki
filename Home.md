@@ -5,5 +5,6 @@ Here is our [syllabus](https://github.com/entertainmenttechnology/Berkoy-ENT3320
 Here you can find [team role descriptions](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/Team-Roles).  
 [R&D Prep (Asynchronous)](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/R&D-Prep-(Asynchronous)).    
 [R&D Challenge 1](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/R&D-Challenge-1).  
-[R&D Challenge 2](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/R&D-Challenge-2). 
+[R&D Challenge 2](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/R&D-Challenge-2).   
+[R&D Challenge 3](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Fall22/wiki/R&D-Challenge-3)
 
