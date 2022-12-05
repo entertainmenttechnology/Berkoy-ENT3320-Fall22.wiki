@@ -58,7 +58,7 @@ Details below.
 * Prepare to discuss with AB goals for R&D 4, as well as finalizing your subteams.  
 * **By the end of the morning of our first class session (12/5)**, submit a written plan into the final deliverables folder on Google Drive summarizing your sketch development plan-- include a brief summary of the user experience, a breakdown of the logic, and a breakdown of the steps to get there. If there is anything you need to research and learn for the sketch, note this.  
 * With the above document, include a list of requests for image and audio assets from our content specialists.           
-* When building off of past work, **fork** prior sketches and place into the R+D 3 folder on Open Processing. (Leave your prior deliverables intact.)   
+* When building off of past work, **fork** prior sketches and place into the R+D 4 folder on Open Processing. (Leave your prior deliverables intact.)   
     
 **R&D 4 DELIVERABLES**:   
   * At least 1 sketch from each sub-team submitted to OpenProcessing under R+D 4, aligned with the goals planned on 12/5. These submitted sketches should be playable and testable by others in the class.             
